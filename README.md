@@ -42,7 +42,7 @@ Join is a task manager inspired by the Kanban method. Your team gets one shared 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/summary.jpg" alt="Summary dashboard" /><p align="center"><b>Summary</b>: key metrics at a glance</p></td>
+    <td width="50%"><img src="/summary.jpg" alt="Summary dashboard" /><p align="center"><b>Summary</b>: key metrics at a glance</p></td>
     <td width="50%"><img src="docs/screenshots/task-details.jpg" alt="Task details dialog" /><p align="center"><b>Task details</b>: subtasks, assignees, priority</p></td>
   </tr>
   <tr>
