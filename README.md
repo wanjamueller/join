@@ -43,16 +43,16 @@ Join is a task manager inspired by the Kanban method. Your team gets one shared 
 <table>
   <tr>
     <td width="50%"><img src="/summary.jpg" alt="Summary dashboard" /><p align="center"><b>Summary</b>: key metrics at a glance</p></td>
-    <td width="50%"><img src="docs/screenshots/task-details.jpg" alt="Task details dialog" /><p align="center"><b>Task details</b>: subtasks, assignees, priority</p></td>
+    <td width="50%"><img src="/task-details.jpg" alt="Task details dialog" /><p align="center"><b>Task details</b>: subtasks, assignees, priority</p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/add-task.jpg" alt="Add task form" /><p align="center"><b>Add Task</b>: validated form with priorities</p></td>
-    <td width="50%"><img src="docs/screenshots/contacts.jpg" alt="Contacts page" /><p align="center"><b>Contacts</b>: team members with details</p></td>
+    <td width="50%"><img src="/add-task.jpg" alt="Add task form" /><p align="center"><b>Add Task</b>: validated form with priorities</p></td>
+    <td width="50%"><img src="/contacts.jpg" alt="Contacts page" /><p align="center"><b>Contacts</b>: team members with details</p></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="docs/screenshots/mobile-board.jpg" alt="Join board on a phone" width="260" />
+  <img src="/mobile-board.jpg" alt="Join board on a phone" width="260" />
   <br />
   <b>Mobile</b>: swipeable columns and a bottom navigation bar
 </p>
